@@ -18,4 +18,8 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Platform.Domain\Platform.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
